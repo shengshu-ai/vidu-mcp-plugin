@@ -1,0 +1,11 @@
+{
+  "mcpServers": {
+    "vidu": {
+      "type": "http",
+      "url": "https://service.vidu.com/vidu/mcp",
+      "headers": {
+        "Authorization": "Token ${VIDU_TOKEN}"
+      }
+    }
+  }
+}
