@@ -1,0 +1,15 @@
+{
+  "name": "vidu",
+  "version": "1.0.0",
+  "description": "Create videos and images from text or photos.",
+  "author": {
+    "name": "Vidu",
+    "url": "https://www.vidu.com"
+  },
+  "homepage": "https://www.vidu.com/mcp",
+  "repository": "https://github.com/shengshu-ai/vidu-mcp-plugin",
+  "license": "MIT",
+  "logo": "assets/logo.png",
+  "keywords": ["vidu", "video", "image", "speech", "mcp"],
+  "mcpServers": "./.mcp.json"
+}
